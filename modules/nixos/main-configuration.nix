@@ -208,6 +208,7 @@ _inputs: {
         gnomeExtensions.appindicator
         gnomeExtensions.runcat
         gnome-tweaks
+        google-chrome
         html2text
         just
         lazygit
