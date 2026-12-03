@@ -228,6 +228,7 @@ _inputs: {
         shellcheck
         shfmt
         showmethekey
+        signal-desktop
         starship
         stow
         tealdeer
