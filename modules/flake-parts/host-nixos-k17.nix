@@ -18,6 +18,7 @@
             OLLAMA_VULKAN = "1";
           };
         };
+        #TODO: get rid of x86_64-linux
         environment.systemPackages = with inputs.nixpkgs.legacyPackages.x86_64-linux.pkgs; [
           openvino
           clinfo

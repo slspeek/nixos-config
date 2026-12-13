@@ -188,6 +188,7 @@ _inputs: {
       # List packages installed in system profile.
       # You can use https://search.nixos.org/ to find more packages (and options).
       environment.systemPackages = with pkgs; [
+        #TODO: get rid of x86_64-linux
         inputs.self.packages.x86_64-linux.toggle-gnome-theme
         alacritty
         alejandra
