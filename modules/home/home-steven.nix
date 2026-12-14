@@ -70,18 +70,19 @@ inputs: {
       programs.bash = {
         enable = true;
         shellAliases = {
-          vc = "cd ~/proj/nixos-config/ && nvim modules/nixos/main-configuration.nix";
-          vh = "cd ~/proj/nixos-config/ && nvim modules/home/home-steven.nix";
-          nfc = "nix flake check .";
-          nfs = "nix flake show";
-          nf = "nix fmt .";
-          ls = "lsd";
-          tree = "lsd --tree";
-          ll = "ls -l";
           la = "ls -a";
-          v = "nvim";
+          lg = "lazygit";
+          ll = "ls -l";
+          ls = "lsd";
+          nfc = "nix flake check .";
+          nf = "nix fmt .";
+          nfs = "nix flake show";
           nrs = "nh os switch";
           nxs = "nix search nixpkgs";
+          tree = "lsd --tree";
+          vc = "cd ~/proj/nixos-config/ && nvim modules/nixos/main-configuration.nix";
+          vh = "cd ~/proj/nixos-config/ && nvim modules/home/home-steven.nix";
+          v = "nvim";
         };
         initExtra = ''
           use() {
