@@ -134,11 +134,11 @@
         "nvf": "nvf"
       },
       "locked": {
-        "lastModified": 1796655362,
-        "narHash": "sha256-SFrSwOhBsOg3oEq1jExO9/+9i74gD7cc7S/H4/kVF/M=",
+        "lastModified": 1797278525,
+        "narHash": "sha256-ZszRvTOnXwoVmaZUKQ4EBRvTnQD0isOcGfjgcxJIUyk=",
         "owner": "slspeek",
         "repo": "nvf",
-        "rev": "db3372de9896a1cec87e300ddd2300404e01e6e6",
+        "rev": "e1db268222e257ee2b1c7b27c084ca9470686afd",
         "type": "github"
       },
       "original": {
